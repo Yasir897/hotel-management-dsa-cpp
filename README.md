@@ -28,3 +28,5 @@ g++ hotel_management.cpp -o hotel
 
 ---
 🎓 University project — Data Structures & Algorithms (Semester 3).
+
+<!-- updated: 2026-12-27 21:58:40 -->
